@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YAOHAN CHEN | Desktop Portfolio</title>
+    <meta
+      name="description"
+      content="陈瑶涵个人网站桌面式原型，所有内容以 Apple 风格窗口在首页弹出。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="system-bar">
+      <div class="system-left">
+        <button class="system-brand" type="button" data-window="readme">YAOHAN CHEN®</button>
+        <button type="button" data-window="selected-work">Works</button>
+        <button type="button" data-window="about">About</button>
+      </div>
+      <time data-live-time>Loading time...</time>
+    </header>
+
+    <main id="top">
+      <section class="desktop-hero" aria-label="桌面首页">
+        <img class="desktop-video" src="assets/her-writing-hero.jpeg" alt="" />
+        <div class="video-fallback"></div>
+        <div class="desktop-vignette"></div>
+        <img class="screen-frame" src="assets/screen-frame.png" alt="" />
+
+        <nav class="desktop-icons" aria-label="桌面导航">
+          <button class="desktop-icon icon-about" type="button" data-window="about">
+            <img class="icon-face about-cat-icon" src="assets/about-cat-icon.png" alt="" />
+            <em>About me.rtf</em>
+          </button>
+          <button class="desktop-icon icon-flag" type="button" data-window="readme">
+            <img class="icon-sticker flag-image-icon" src="assets/flag-icon.png" alt="" />
+            <em>flag.gif</em>
+          </button>
+          <button class="desktop-icon icon-pdf" type="button" data-window="cv">
+            <img class="icon-document cv-image-icon" src="assets/cv-icon.png" alt="" />
+            <em>CV_2026↗</em>
+          </button>
+          <button class="desktop-icon icon-projects" type="button" data-window="selected-work">
+            <img class="icon-folder projects-image-icon" src="assets/projects-icon.png" alt="" />
+            <em>Projects</em>
+          </button>
+          <button class="desktop-icon icon-reset" type="button" data-reset-icons>
+            <img class="icon-reset-symbol reset-image-icon" src="assets/reset-icon.png" alt="" />
+            <em>Reset</em>
+          </button>
+        </nav>
+
+        <div class="window-layer" aria-live="polite">
+          <article class="popup-window selected-work-window active" data-window-panel="selected-work">
+            <div class="popup-titlebar">
+              <div class="traffic-lights">
+                <button type="button" class="dot red" data-close aria-label="关闭"></button>
+                <button type="button" class="dot yellow" data-size-window aria-label="调整窗口大小"></button>
+                <button type="button" class="dot green" data-fullscreen-window aria-label="全屏窗口"></button>
+              </div>
+              <h2>Selected Work</h2>
+            </div>
+            <div class="selected-work-content">
+              <div class="folder-view active" data-project-view="folders">
+                <p class="folder-note">Open a folder to browse works by capability line.</p>
+                <div class="capability-folders">
+                  <button class="capability-folder" type="button" data-gallery="commerce">
+                    <span class="folder-large folder-commerce"></span>
+                    <strong>AI Commerce Visuals</strong>
+                    <em>product_system.folder</em>
+                  </button>
+                  <button class="capability-folder" type="button" data-gallery="characters">
+                    <span class="folder-large folder-character"></span>
+                    <strong>Character & Social Play</strong>
+                    <em>character_world.folder</em>
+                  </button>
+                  <button class="capability-folder" type="button" data-gallery="spatial">
+                    <span class="folder-large folder-spatial"></span>
+                    <strong>3D / Spatial / Exhibition</strong>
+                    <em>spatial_image.folder</em>
+                  </button>
+                </div>
+              </div>
+
+              <div class="gallery-view" data-project-view="gallery">
+                <button class="back-button" type="button" data-gallery-back>← Projects</button>
+                <header class="project-intro">
+                  <div>
+                    <span data-gallery-index>01</span>
+                    <strong data-gallery-title>AI Product Visual System</strong>
+                  </div>
+                  <p>
+                    <span data-gallery-subtitle>Commercial image workflow</span><br />
+                    <em data-gallery-date>2024 - 2026</em>
+                  </p>
+                  <p data-gallery-description>
+                    A modular visual system for product images, social assets, listings and campaign
+                    fragments. Built as a repeatable workflow rather than a single image set.
+                  </p>
+                </header>
+                <div class="image-masonry">
+                  <button class="image-card h-medium" type="button" data-commerce-showcase="social">
+                    <span class="commerce-video-preview">
+                      <video src="assets/commerce-social-01.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-social-02.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-social-03.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                    </span>
+                    <em data-gallery-item="0">Product Study</em>
+                  </button>
+                  <button class="image-card h-tall" type="button" data-commerce-showcase="hero">
+                    <span class="commerce-video-preview">
+                      <video src="assets/commerce-hero-01.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-hero-02.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-hero-03.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-hero-04.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                    </span>
+                    <em data-gallery-item="1">Hero Scene</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-showcase="talking">
+                    <span class="commerce-video-preview">
+                      <video src="assets/commerce-talking-01.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-talking-02.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-talking-03.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-talking-04.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-talking-05.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-talking-06.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-talking-07.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                    </span>
+                    <em data-gallery-item="2">Listing Set</em>
+                  </button>
+                  <button class="image-card h-short" type="button" data-commerce-showcase="remake">
+                    <span class="commerce-video-preview">
+                      <video src="assets/commerce-remake-01.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video src="assets/commerce-remake-02.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                    </span>
+                    <em data-gallery-item="3">Banner</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="vase">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-vase-01.jpeg" alt="" />
+                      <img src="assets/commerce-vase-02.jpeg" alt="" />
+                      <img src="assets/commerce-vase-03.jpeg" alt="" />
+                      <img src="assets/commerce-vase-04.jpeg" alt="" />
+                      <img src="assets/commerce-vase-05.jpeg" alt="" />
+                      <img src="assets/commerce-vase-06.jpeg" alt="" />
+                      <img src="assets/commerce-vase-07.jpeg" alt="" />
+                      <img src="assets/commerce-vase-08.jpeg" alt="" />
+                      <img src="assets/commerce-vase-09.jpeg" alt="" />
+                      <img src="assets/commerce-vase-10.jpeg" alt="" />
+                    </span>
+                    <em data-gallery-item="4">Social Kit</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="lamp">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-lamp-01.jpeg" alt="" />
+                      <img src="assets/commerce-lamp-02.jpeg" alt="" />
+                      <img src="assets/commerce-lamp-03.jpeg" alt="" />
+                      <img src="assets/commerce-lamp-04.jpeg" alt="" />
+                      <img src="assets/commerce-lamp-05.jpeg" alt="" />
+                      <img src="assets/commerce-lamp-06.jpeg" alt="" />
+                      <img src="assets/commerce-lamp-07.jpeg" alt="" />
+                      <img src="assets/commerce-lamp-08.jpeg" alt="" />
+                      <img src="assets/commerce-lamp-09.jpeg" alt="" />
+                    </span>
+                    <em>台灯套图</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="perfume">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-perfume-01.png" alt="" />
+                      <img src="assets/commerce-perfume-02.jpeg" alt="" />
+                      <img src="assets/commerce-perfume-03.jpeg" alt="" />
+                      <img src="assets/commerce-perfume-04.jpeg" alt="" />
+                      <img src="assets/commerce-perfume-05.jpeg" alt="" />
+                      <img src="assets/commerce-perfume-06.png" alt="" />
+                      <img src="assets/commerce-perfume-07.png" alt="" />
+                      <img src="assets/commerce-perfume-08.png" alt="" />
+                      <img src="assets/commerce-perfume-09.png" alt="" />
+                      <img src="assets/commerce-perfume-10.png" alt="" />
+                    </span>
+                    <em>香水套图</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="winter">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-winter-01.jpg" alt="" />
+                      <img src="assets/commerce-winter-02.jpg" alt="" />
+                      <img src="assets/commerce-winter-03.png" alt="" />
+                      <img src="assets/commerce-winter-04.jpg" alt="" />
+                    </span>
+                    <em>冬季雪景</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="reliefVase">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-relief-vase-01.png" alt="" />
+                      <img src="assets/commerce-relief-vase-02.png" alt="" />
+                      <img src="assets/commerce-relief-vase-03.png" alt="" />
+                      <img src="assets/commerce-relief-vase-04.png" alt="" />
+                      <img src="assets/commerce-relief-vase-05.png" alt="" />
+                      <img src="assets/commerce-relief-vase-06.png" alt="" />
+                      <img src="assets/commerce-relief-vase-07.png" alt="" />
+                      <img src="assets/commerce-relief-vase-08.png" alt="" />
+                      <img src="assets/commerce-relief-vase-09.jpeg" alt="" />
+                      <img src="assets/commerce-relief-vase-10.png" alt="" />
+                    </span>
+                    <em>浮雕陶瓷花瓶</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="bgRun">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-bg-run-01.png" alt="" />
+                      <img src="assets/commerce-bg-run-02.png" alt="" />
+                      <img src="assets/commerce-bg-run-03.png" alt="" />
+                      <img src="assets/commerce-bg-run-04.png" alt="" />
+                      <img src="assets/commerce-bg-run-05.png" alt="" />
+                      <img src="assets/commerce-bg-run-06.png" alt="" />
+                      <img src="assets/commerce-bg-run-07.png" alt="" />
+                      <img src="assets/commerce-bg-run-08.png" alt="" />
+                      <img src="assets/commerce-bg-run-09.png" alt="" />
+                      <img src="assets/commerce-bg-run-10.png" alt="" />
+                      <img src="assets/commerce-bg-run-11.png" alt="" />
+                    </span>
+                    <em>换背景跑图</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="big">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-big-01.png" alt="" />
+                      <img src="assets/commerce-big-02.png" alt="" />
+                      <img src="assets/commerce-big-03.png" alt="" />
+                      <img src="assets/commerce-big-04.png" alt="" />
+                    </span>
+                    <em>大大大</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="halloween">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-halloween-01.png" alt="" />
+                      <img src="assets/commerce-halloween-02.png" alt="" />
+                      <img src="assets/commerce-halloween-03.png" alt="" />
+                      <img src="assets/commerce-halloween-04.png" alt="" />
+                    </span>
+                    <em>万圣商品摄影</em>
+                  </button>
+                  <button class="image-card h-medium" type="button" data-commerce-image-showcase="comfyBg">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-comfy-bg-01.png" alt="" />
+                      <img src="assets/commerce-comfy-bg-02.png" alt="" />
+                      <img src="assets/commerce-comfy-bg-03.png" alt="" />
+                      <img src="assets/commerce-comfy-bg-04.png" alt="" />
+                      <img src="assets/commerce-comfy-bg-05.png" alt="" />
+                      <img src="assets/commerce-comfy-bg-06.png" alt="" />
+                      <img src="assets/commerce-comfy-bg-07.png" alt="" />
+                      <img src="assets/commerce-comfy-bg-08.png" alt="" />
+                      <img src="assets/commerce-comfy-bg-09.png" alt="" />
+                    </span>
+                    <em>ComfyUI背景实验</em>
+                  </button>
+                  <button class="image-card h-tall" type="button" data-commerce-image-showcase="uglyThings">
+                    <span class="commerce-image-preview commerce-image-stack">
+                      <img src="assets/commerce-ugly-things-01.png" alt="" />
+                      <img src="assets/commerce-ugly-things-02.png" alt="" />
+                    </span>
+                    <em>淘宝丑东西大赏</em>
+                  </button>
+                  <button class="image-card h-tall" type="button" data-commerce-image-showcase="listing">
+                    <span class="commerce-image-preview">
+                      <img src="assets/commerce-listing-01.png" alt="" />
+                      <img src="assets/commerce-listing-02.png" alt="" />
+                      <img src="assets/commerce-listing-03.png" alt="" />
+                      <img src="assets/commerce-listing-04.png" alt="" />
+                    </span>
+                    <em data-gallery-item="5">Character</em>
+                  </button>
+                  <button class="image-card h-short" type="button" data-detail-row>
+                    <span></span>
+                    <em data-gallery-item="6">Motion</em>
+                  </button>
+                  <button class="image-card h-tall" type="button" data-detail-row>
+                    <span></span>
+                    <em data-gallery-item="7">Editorial</em>
+                  </button>
+                </div>
+                <section class="commerce-video-showcase" aria-label="AI Commerce 视频作品">
+                  <button class="back-button" type="button" data-commerce-showcase-back>← 返回作品列表</button>
+                  <div class="commerce-video-grid">
+                    <video class="natural-video" src="assets/commerce-social-01.mp4" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video></video>
+                    <video class="natural-video" src="assets/commerce-social-02.mp4" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video></video>
+                    <video class="natural-video" src="assets/commerce-social-03.mp4" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video></video>
+                    <video class="natural-video" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video hidden></video>
+                    <video class="natural-video" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video hidden></video>
+                    <video class="natural-video" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video hidden></video>
+                    <video class="natural-video" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video hidden></video>
+                  </div>
+                </section>
+                <section class="commerce-image-showcase" aria-label="AI Commerce 图片作品">
+                  <button class="back-button" type="button" data-commerce-image-showcase-back>← 返回作品列表</button>
+                  <div class="commerce-image-grid">
+                    <img src="assets/commerce-listing-01.png" alt="" data-commerce-showcase-image />
+                    <img src="assets/commerce-listing-02.png" alt="" data-commerce-showcase-image />
+                    <img src="assets/commerce-listing-03.png" alt="" data-commerce-showcase-image />
+                    <img src="assets/commerce-listing-04.png" alt="" data-commerce-showcase-image />
+                    <img alt="" data-commerce-showcase-image hidden />
+                    <img alt="" data-commerce-showcase-image hidden />
+                    <img alt="" data-commerce-showcase-image hidden />
+                    <img alt="" data-commerce-showcase-image hidden />
+                    <img alt="" data-commerce-showcase-image hidden />
+                    <img alt="" data-commerce-showcase-image hidden />
+                    <img alt="" data-commerce-showcase-image hidden />
+                  </div>
+                </section>
+              </div>
+            </div>
+          </article>
+
+          <article class="popup-window small-window" data-window-panel="about">
+            <div class="popup-titlebar">
+              <div class="traffic-lights">
+                <button type="button" class="dot red" data-close aria-label="关闭"></button>
+                <button type="button" class="dot yellow" data-size-window aria-label="调整窗口大小"></button>
+                <button type="button" class="dot green" data-fullscreen-window aria-label="全屏窗口"></button>
+              </div>
+              <h2>About me.rtf</h2>
+            </div>
+            <div class="text-document">
+              <h3>陈瑶涵 / YAOHAN CHEN</h3>
+              <p>
+                AIGC 与 3D 视觉设计师，拥有数字导演与视觉传达背景，擅长将生成式 AI、3D 建模、动态影像与商业视觉生产流程结合，创作覆盖商品视觉、社交内容玩法、角色实验与空间影像。
+              </p>
+              <p>
+                Contact: <a href="mailto:hakumiya506@gmail.com">hakumiya506@gmail.com</a> · WeChat:
+                HaKuMiYaKy506
+              </p>
+            </div>
+          </article>
+
+          <article class="popup-window cv-window about-cv-window" data-window-panel="cv">
+            <div class="popup-titlebar">
+              <div class="traffic-lights">
+                <button type="button" class="dot red" data-close aria-label="关闭"></button>
+                <button type="button" class="dot yellow" data-size-window aria-label="调整窗口大小"></button>
+                <button type="button" class="dot green" data-fullscreen-window aria-label="全屏窗口"></button>
+              </div>
+              <h2>About me</h2>
+            </div>
+            <div class="about-cv-content">
+              <section class="about-cv-row intro-row">
+                <aside>
+                  <p>
+                    陈瑶涵<br />
+                    CHENYAOHAN<br />
+                    2000/05/26<br />
+                    26<br />
+                    China
+                  </p>
+                  <p>
+                    18305926805<br />
+                    HaKuMiYaKy506<br />
+                    <a href="mailto:hakumiya506@gmail.com">hakumiya506@gmail.com</a><br />
+                    <a href="assets/cv-chen-yaohan-2026.pdf" target="_blank" rel="noreferrer">Download PDF CV ↗</a>
+                  </p>
+                </aside>
+                <div>
+                  <p class="cv-lead">
+                    AIGC 效果设计师，皇家艺术学院数字指导硕士。具备 CGI 三维制作与
+                    AIGC 图像 / 视频生成的复合能力，擅长将分散的生成需求沉淀为可复用的
+                    SOP 与评估体系。专注于让创意生产从依赖个人经验走向标准化、可规模化，
+                    释放设计资源投入更高价值的工作。
+                  </p>
+                </div>
+              </section>
+
+              <section class="about-cv-row">
+                <aside>Education</aside>
+                <div class="cv-list two-col">
+                  <p>
+                    <strong>英国皇家艺术学院</strong><br />
+                    数字指导专业硕士学位<br />
+                    <em>2022.09 - 2023.09</em>
+                  </p>
+                  <p>
+                    <strong>澳门科技大学</strong><br />
+                    视觉传达设计学士学位<br />
+                    <em>2018.09 - 2022.06</em>
+                  </p>
+                </div>
+              </section>
+
+              <section class="about-cv-row">
+                <aside>Work</aside>
+                <div class="cv-list">
+                  <article>
+                    <h3>北京美图之家科技有限公司 · AIGC 效果设计师</h3>
+                    <em>2024.01 - Now</em>
+                    <ul>
+                      <li>搭建覆盖商品详情页、商拍摄影、爆款视频、模特换衣等场景的生成 SOP。</li>
+                      <li>设计 Meta Prompt 逻辑，让用户上传商品、简短提示词与核心卖点后完成个性化生成。</li>
+                      <li>编写爆款视频生成 Agent 的 Skill 模块，定义任务拆解、工具调用与产出标准。</li>
+                      <li>建立商品图、生成视频、WHEE 二次元 / 追星向物料与玩法的多维度效果评估框架。</li>
+                      <li>结合用户反馈与数据表现，持续优化模型效果、生成策略和视觉内容方向。</li>
+                      <li>负责 WHEE 玩法效果内容制作。</li>
+                    </ul>
+                  </article>
+                  <article>
+                    <h3>北京阿特沃斯科技有限公司 · 数字艺术设计师</h3>
+                    <em>2023.10 - 2024.01</em>
+                    <p>主要负责数字人的三维全流程设计。</p>
+                  </article>
+                </div>
+              </section>
+
+              <section class="about-cv-row">
+                <aside>Internship</aside>
+                <div class="cv-list">
+                  <article>
+                    <h3>澳门科技大学数字建构实验室 · 设计实习生</h3>
+                    <em>2021.07 - 2021.09</em>
+                    <p>
+                      参与福州新华书店翻新设计改造案策划、场地勘测、本地文化景观调研，
+                      并用 AI、Ps、AE 等软件进行 Demo 动画制作。
+                    </p>
+                  </article>
+                  <article>
+                    <h3>福建佳视公司 · 建模师实习生</h3>
+                    <em>2021.07</em>
+                    <p>参与地产宣传片三维模型搭建，使用 3DMax 制作楼盘沙盘模型。</p>
+                  </article>
+                  <article>
+                    <h3>BEYOND 国际科技创新 EXPO · 志愿者领队</h3>
+                    <em>2022.12</em>
+                    <p>带领志愿者负责展览部分区域的行政工作。</p>
+                  </article>
+                </div>
+              </section>
+
+              <section class="about-cv-row">
+                <aside>Exhibitions</aside>
+                <div class="cv-list two-col">
+                  <p>
+                    <strong>她写 Her Writing</strong><br />
+                    法国蓬皮杜中心 IRCAM 研讨会<br />
+                    <em>2023.03</em>
+                  </p>
+                  <p>
+                    <strong>重塑 : Pangu</strong><br />
+                    广州 Lowlowland 8 秒硬控群展<br />
+                    <em>2024.09.29 - 2024.10.29</em>
+                  </p>
+                  <p>
+                    <strong>体验深呼吸</strong><br />
+                    粤港澳大湾区文化创意展<br />
+                    <em>2022</em>
+                  </p>
+                </div>
+              </section>
+
+              <section class="about-cv-row">
+                <aside>Skills</aside>
+                <div class="cv-list two-col">
+                  <p>
+                    <strong>AIGC</strong><br />
+                    常见 AI 生图 / 生视频模型，提示词制作，工作流搭建，Midjourney，
+                    Stable Diffusion，ComfyUI 工作流搭建与调整，风格、场景、人物 LoRA 训练。
+                  </p>
+                  <p>
+                    <strong>CGI</strong><br />
+                    C4D、ZBrush、Blender、3ds Max、Marvelous Designer、Substance Painter，
+                    Photoshop、Illustrator、InDesign、After Effects，Motion Capture 动补设备及配套软件。
+                  </p>
+                </div>
+              </section>
+            </div>
+          </article>
+
+          <article class="popup-window small-window" data-window-panel="readme">
+            <div class="popup-titlebar">
+              <div class="traffic-lights">
+                <button type="button" class="dot red" data-close aria-label="关闭"></button>
+                <button type="button" class="dot yellow" data-size-window aria-label="调整窗口大小"></button>
+                <button type="button" class="dot green" data-fullscreen-window aria-label="全屏窗口"></button>
+              </div>
+              <h2>flag.gif</h2>
+            </div>
+            <div class="text-document">
+              <h3>Desktop Portfolio</h3>
+              <p>
+                A small operating system for images: commerce workflows, character play, 3D scenes
+                and exhibition fragments live together as files on one cinematic desktop.
+              </p>
+              <p>
+                Built for Yaohan Chen / Hakumiya, an AIGC and 3D visual designer working between
+                repeatable production systems and atmospheric digital worlds.
+              </p>
+            </div>
+          </article>
+
+          <article class="popup-window project-detail-window" data-window-panel="project-detail">
+            <div class="popup-titlebar">
+              <div class="traffic-lights">
+                <button type="button" class="dot red" data-close aria-label="关闭"></button>
+                <button type="button" class="dot yellow" data-size-window aria-label="调整窗口大小"></button>
+                <button type="button" class="dot green" data-fullscreen-window aria-label="全屏窗口"></button>
+              </div>
+              <h2>Project Detail</h2>
+            </div>
+            <div class="project-detail-content">
+              <div class="project-detail-media" data-project-detail-media>
+                <img src="assets/her-writing-hero.jpeg" alt="" data-project-detail-image />
+                <video autoplay muted loop playsinline controls preload="metadata" data-project-detail-video hidden></video>
+              </div>
+              <div class="project-detail-copy">
+                <p class="project-eyebrow" data-project-detail-eyebrow>3D / Spatial / Exhibition · 2023</p>
+                <h3 data-project-detail-title>Her Writing 她写</h3>
+                <p data-project-detail-description>
+                  A dark, performance-like visual project combining cinematic scene design, sound
+                  context and exhibition imagery.
+                </p>
+                <ul class="project-facts" data-project-detail-facts>
+                  <li>Role: 3D visual design / cinematic image direction</li>
+                  <li>Tools: C4D, UE / real-time scene thinking, compositing</li>
+                  <li>Output: exhibition-oriented image and moving image system</li>
+                </ul>
+                <p class="project-outcome" data-project-detail-outcome>
+                  The project anchors the portfolio's authorial side: atmospheric, bodily and
+                  spatial, with a strong image-first language.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
