@@ -8,7 +8,8 @@
       name="description"
       content="陈瑶涵个人网站桌面式原型，所有内容以 Apple 风格窗口在首页弹出。"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="preload" as="image" href="assets/home-poster.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="styles.css?v=home-loop-1" />
   </head>
   <body>
     <header class="system-bar">
@@ -22,30 +23,34 @@
 
     <main id="top">
       <section class="desktop-hero" aria-label="桌面首页">
-        <img class="desktop-video" src="assets/her-writing-hero.jpeg" alt="" />
+        <video class="desktop-video" poster="assets/home-poster.webp" aria-hidden="true"
+          autoplay muted loop playsinline preload="metadata" disablepictureinpicture>
+          <source src="assets/home-loop-720.mp4" media="(max-width: 980px)" type="video/mp4" />
+          <source src="assets/home-loop-1080.mp4" type="video/mp4" />
+        </video>
         <div class="video-fallback"></div>
         <div class="desktop-vignette"></div>
-        <img class="screen-frame" src="assets/screen-frame.png" alt="" />
+        <img class="screen-frame" src="assets/screen-frame.webp" alt="" />
 
         <nav class="desktop-icons" aria-label="桌面导航">
           <button class="desktop-icon icon-about" type="button" data-window="about">
-            <img class="icon-face about-cat-icon" src="assets/about-cat-icon.png" alt="" />
+            <img class="icon-face about-cat-icon" src="assets/about-cat-icon.webp" alt="" />
             <em>About me.rtf</em>
           </button>
           <button class="desktop-icon icon-flag" type="button" data-window="readme">
-            <img class="icon-sticker flag-image-icon" src="assets/flag-icon.png" alt="" />
+            <img class="icon-sticker flag-image-icon" src="assets/flag-icon.webp" alt="" />
             <em>flag.gif</em>
           </button>
           <button class="desktop-icon icon-pdf" type="button" data-window="cv">
-            <img class="icon-document cv-image-icon" src="assets/cv-icon.png" alt="" />
+            <img class="icon-document cv-image-icon" src="assets/cv-icon.webp" alt="" />
             <em>CV_2026↗</em>
           </button>
           <button class="desktop-icon icon-projects" type="button" data-window="selected-work">
-            <img class="icon-folder projects-image-icon" src="assets/projects-icon.png" alt="" />
+            <img class="icon-folder projects-image-icon" src="assets/projects-icon.webp" alt="" />
             <em>Projects</em>
           </button>
           <button class="desktop-icon icon-reset" type="button" data-reset-icons>
-            <img class="icon-reset-symbol reset-image-icon" src="assets/reset-icon.png" alt="" />
+            <img class="icon-reset-symbol reset-image-icon" src="assets/reset-icon.webp" alt="" />
             <em>Reset</em>
           </button>
         </nav>
@@ -101,169 +106,169 @@
                 <div class="image-masonry">
                   <button class="image-card h-medium" type="button" data-commerce-showcase="social">
                     <span class="commerce-video-preview">
-                      <video src="assets/commerce-social-01.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-social-02.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-social-03.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video data-src="assets/commerce-social-01.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-social-02.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-social-03.mp4" muted loop playsinline preload="none"></video>
                     </span>
                     <em data-gallery-item="0">Product Study</em>
                   </button>
                   <button class="image-card h-tall" type="button" data-commerce-showcase="hero">
                     <span class="commerce-video-preview">
-                      <video src="assets/commerce-hero-01.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-hero-02.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-hero-03.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-hero-04.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video data-src="assets/commerce-hero-01.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-hero-02.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-hero-03.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-hero-04.mp4" muted loop playsinline preload="none"></video>
                     </span>
                     <em data-gallery-item="1">Hero Scene</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-showcase="talking">
                     <span class="commerce-video-preview">
-                      <video src="assets/commerce-talking-01.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-talking-02.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-talking-03.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-talking-04.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-talking-05.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-talking-06.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-talking-07.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video data-src="assets/commerce-talking-01.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-talking-02.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-talking-03.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-talking-04.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-talking-05.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-talking-06.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-talking-07.mp4" muted loop playsinline preload="none"></video>
                     </span>
                     <em data-gallery-item="2">Listing Set</em>
                   </button>
                   <button class="image-card h-short" type="button" data-commerce-showcase="remake">
                     <span class="commerce-video-preview">
-                      <video src="assets/commerce-remake-01.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                      <video src="assets/commerce-remake-02.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                      <video data-src="assets/commerce-remake-01.mp4" muted loop playsinline preload="none"></video>
+                      <video data-src="assets/commerce-remake-02.mp4" muted loop playsinline preload="none"></video>
                     </span>
                     <em data-gallery-item="3">Banner</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="vase">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-vase-01.jpeg" alt="" />
-                      <img src="assets/commerce-vase-02.jpeg" alt="" />
-                      <img src="assets/commerce-vase-03.jpeg" alt="" />
-                      <img src="assets/commerce-vase-04.jpeg" alt="" />
-                      <img src="assets/commerce-vase-05.jpeg" alt="" />
-                      <img src="assets/commerce-vase-06.jpeg" alt="" />
-                      <img src="assets/commerce-vase-07.jpeg" alt="" />
-                      <img src="assets/commerce-vase-08.jpeg" alt="" />
-                      <img src="assets/commerce-vase-09.jpeg" alt="" />
-                      <img src="assets/commerce-vase-10.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-01.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-02.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-03.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-04.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-05.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-06.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-07.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-08.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-09.jpeg" alt="" />
+                      <img data-src="assets/commerce-vase-10.jpeg" alt="" />
                     </span>
                     <em data-gallery-item="4">Social Kit</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="lamp">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-lamp-01.jpeg" alt="" />
-                      <img src="assets/commerce-lamp-02.jpeg" alt="" />
-                      <img src="assets/commerce-lamp-03.jpeg" alt="" />
-                      <img src="assets/commerce-lamp-04.jpeg" alt="" />
-                      <img src="assets/commerce-lamp-05.jpeg" alt="" />
-                      <img src="assets/commerce-lamp-06.jpeg" alt="" />
-                      <img src="assets/commerce-lamp-07.jpeg" alt="" />
-                      <img src="assets/commerce-lamp-08.jpeg" alt="" />
-                      <img src="assets/commerce-lamp-09.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-01.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-02.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-03.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-04.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-05.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-06.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-07.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-08.jpeg" alt="" />
+                      <img data-src="assets/commerce-lamp-09.jpeg" alt="" />
                     </span>
                     <em>台灯套图</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="perfume">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-perfume-01.png" alt="" />
-                      <img src="assets/commerce-perfume-02.jpeg" alt="" />
-                      <img src="assets/commerce-perfume-03.jpeg" alt="" />
-                      <img src="assets/commerce-perfume-04.jpeg" alt="" />
-                      <img src="assets/commerce-perfume-05.jpeg" alt="" />
-                      <img src="assets/commerce-perfume-06.png" alt="" />
-                      <img src="assets/commerce-perfume-07.png" alt="" />
-                      <img src="assets/commerce-perfume-08.png" alt="" />
-                      <img src="assets/commerce-perfume-09.png" alt="" />
-                      <img src="assets/commerce-perfume-10.png" alt="" />
+                      <img data-src="assets/commerce-perfume-01.png" alt="" />
+                      <img data-src="assets/commerce-perfume-02.jpeg" alt="" />
+                      <img data-src="assets/commerce-perfume-03.jpeg" alt="" />
+                      <img data-src="assets/commerce-perfume-04.jpeg" alt="" />
+                      <img data-src="assets/commerce-perfume-05.jpeg" alt="" />
+                      <img data-src="assets/commerce-perfume-06.png" alt="" />
+                      <img data-src="assets/commerce-perfume-07.png" alt="" />
+                      <img data-src="assets/commerce-perfume-08.png" alt="" />
+                      <img data-src="assets/commerce-perfume-09.png" alt="" />
+                      <img data-src="assets/commerce-perfume-10.png" alt="" />
                     </span>
                     <em>香水套图</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="winter">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-winter-01.jpg" alt="" />
-                      <img src="assets/commerce-winter-02.jpg" alt="" />
-                      <img src="assets/commerce-winter-03.png" alt="" />
-                      <img src="assets/commerce-winter-04.jpg" alt="" />
+                      <img data-src="assets/commerce-winter-01.jpg" alt="" />
+                      <img data-src="assets/commerce-winter-02.jpg" alt="" />
+                      <img data-src="assets/commerce-winter-03.png" alt="" />
+                      <img data-src="assets/commerce-winter-04.jpg" alt="" />
                     </span>
                     <em>冬季雪景</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="reliefVase">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-relief-vase-01.png" alt="" />
-                      <img src="assets/commerce-relief-vase-02.png" alt="" />
-                      <img src="assets/commerce-relief-vase-03.png" alt="" />
-                      <img src="assets/commerce-relief-vase-04.png" alt="" />
-                      <img src="assets/commerce-relief-vase-05.png" alt="" />
-                      <img src="assets/commerce-relief-vase-06.png" alt="" />
-                      <img src="assets/commerce-relief-vase-07.png" alt="" />
-                      <img src="assets/commerce-relief-vase-08.png" alt="" />
-                      <img src="assets/commerce-relief-vase-09.jpeg" alt="" />
-                      <img src="assets/commerce-relief-vase-10.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-01.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-02.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-03.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-04.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-05.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-06.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-07.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-08.png" alt="" />
+                      <img data-src="assets/commerce-relief-vase-09.jpeg" alt="" />
+                      <img data-src="assets/commerce-relief-vase-10.png" alt="" />
                     </span>
                     <em>浮雕陶瓷花瓶</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="bgRun">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-bg-run-01.png" alt="" />
-                      <img src="assets/commerce-bg-run-02.png" alt="" />
-                      <img src="assets/commerce-bg-run-03.png" alt="" />
-                      <img src="assets/commerce-bg-run-04.png" alt="" />
-                      <img src="assets/commerce-bg-run-05.png" alt="" />
-                      <img src="assets/commerce-bg-run-06.png" alt="" />
-                      <img src="assets/commerce-bg-run-07.png" alt="" />
-                      <img src="assets/commerce-bg-run-08.png" alt="" />
-                      <img src="assets/commerce-bg-run-09.png" alt="" />
-                      <img src="assets/commerce-bg-run-10.png" alt="" />
-                      <img src="assets/commerce-bg-run-11.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-01.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-02.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-03.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-04.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-05.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-06.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-07.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-08.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-09.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-10.png" alt="" />
+                      <img data-src="assets/commerce-bg-run-11.png" alt="" />
                     </span>
                     <em>换背景跑图</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="big">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-big-01.png" alt="" />
-                      <img src="assets/commerce-big-02.png" alt="" />
-                      <img src="assets/commerce-big-03.png" alt="" />
-                      <img src="assets/commerce-big-04.png" alt="" />
+                      <img data-src="assets/commerce-big-01.png" alt="" />
+                      <img data-src="assets/commerce-big-02.png" alt="" />
+                      <img data-src="assets/commerce-big-03.png" alt="" />
+                      <img data-src="assets/commerce-big-04.png" alt="" />
                     </span>
                     <em>大大大</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="halloween">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-halloween-01.png" alt="" />
-                      <img src="assets/commerce-halloween-02.png" alt="" />
-                      <img src="assets/commerce-halloween-03.png" alt="" />
-                      <img src="assets/commerce-halloween-04.png" alt="" />
+                      <img data-src="assets/commerce-halloween-01.png" alt="" />
+                      <img data-src="assets/commerce-halloween-02.png" alt="" />
+                      <img data-src="assets/commerce-halloween-03.png" alt="" />
+                      <img data-src="assets/commerce-halloween-04.png" alt="" />
                     </span>
                     <em>万圣商品摄影</em>
                   </button>
                   <button class="image-card h-medium" type="button" data-commerce-image-showcase="comfyBg">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-comfy-bg-01.png" alt="" />
-                      <img src="assets/commerce-comfy-bg-02.png" alt="" />
-                      <img src="assets/commerce-comfy-bg-03.png" alt="" />
-                      <img src="assets/commerce-comfy-bg-04.png" alt="" />
-                      <img src="assets/commerce-comfy-bg-05.png" alt="" />
-                      <img src="assets/commerce-comfy-bg-06.png" alt="" />
-                      <img src="assets/commerce-comfy-bg-07.png" alt="" />
-                      <img src="assets/commerce-comfy-bg-08.png" alt="" />
-                      <img src="assets/commerce-comfy-bg-09.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-01.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-02.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-03.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-04.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-05.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-06.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-07.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-08.png" alt="" />
+                      <img data-src="assets/commerce-comfy-bg-09.png" alt="" />
                     </span>
                     <em>ComfyUI背景实验</em>
                   </button>
                   <button class="image-card h-tall" type="button" data-commerce-image-showcase="uglyThings">
                     <span class="commerce-image-preview commerce-image-stack">
-                      <img src="assets/commerce-ugly-things-01.png" alt="" />
-                      <img src="assets/commerce-ugly-things-02.png" alt="" />
+                      <img data-src="assets/commerce-ugly-things-01.png" alt="" />
+                      <img data-src="assets/commerce-ugly-things-02.png" alt="" />
                     </span>
                     <em>淘宝丑东西大赏</em>
                   </button>
                   <button class="image-card h-tall" type="button" data-commerce-image-showcase="listing">
                     <span class="commerce-image-preview">
-                      <img src="assets/commerce-listing-01.png" alt="" />
-                      <img src="assets/commerce-listing-02.png" alt="" />
-                      <img src="assets/commerce-listing-03.png" alt="" />
-                      <img src="assets/commerce-listing-04.png" alt="" />
+                      <img data-src="assets/commerce-listing-01.png" alt="" />
+                      <img data-src="assets/commerce-listing-02.png" alt="" />
+                      <img data-src="assets/commerce-listing-03.png" alt="" />
+                      <img data-src="assets/commerce-listing-04.png" alt="" />
                     </span>
                     <em data-gallery-item="5">Character</em>
                   </button>
@@ -279,9 +284,9 @@
                 <section class="commerce-video-showcase" aria-label="AI Commerce 视频作品">
                   <button class="back-button" type="button" data-commerce-showcase-back>← 返回作品列表</button>
                   <div class="commerce-video-grid">
-                    <video class="natural-video" src="assets/commerce-social-01.mp4" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video></video>
-                    <video class="natural-video" src="assets/commerce-social-02.mp4" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video></video>
-                    <video class="natural-video" src="assets/commerce-social-03.mp4" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video></video>
+                    <video class="natural-video" autoplay muted loop playsinline controls preload="none" data-commerce-showcase-video data-natural-video></video>
+                    <video class="natural-video" autoplay muted loop playsinline controls preload="none" data-commerce-showcase-video data-natural-video></video>
+                    <video class="natural-video" autoplay muted loop playsinline controls preload="none" data-commerce-showcase-video data-natural-video></video>
                     <video class="natural-video" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video hidden></video>
                     <video class="natural-video" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video hidden></video>
                     <video class="natural-video" autoplay muted loop playsinline controls preload="metadata" data-commerce-showcase-video data-natural-video hidden></video>
@@ -291,10 +296,10 @@
                 <section class="commerce-image-showcase" aria-label="AI Commerce 图片作品">
                   <button class="back-button" type="button" data-commerce-image-showcase-back>← 返回作品列表</button>
                   <div class="commerce-image-grid">
-                    <img src="assets/commerce-listing-01.png" alt="" data-commerce-showcase-image />
-                    <img src="assets/commerce-listing-02.png" alt="" data-commerce-showcase-image />
-                    <img src="assets/commerce-listing-03.png" alt="" data-commerce-showcase-image />
-                    <img src="assets/commerce-listing-04.png" alt="" data-commerce-showcase-image />
+                    <img alt="" data-commerce-showcase-image />
+                    <img alt="" data-commerce-showcase-image />
+                    <img alt="" data-commerce-showcase-image />
+                    <img alt="" data-commerce-showcase-image />
                     <img alt="" data-commerce-showcase-image hidden />
                     <img alt="" data-commerce-showcase-image hidden />
                     <img alt="" data-commerce-showcase-image hidden />
@@ -500,7 +505,7 @@
             </div>
             <div class="project-detail-content">
               <div class="project-detail-media" data-project-detail-media>
-                <img src="assets/her-writing-hero.jpeg" alt="" data-project-detail-image />
+                <img alt="" data-project-detail-image hidden />
                 <video autoplay muted loop playsinline controls preload="metadata" data-project-detail-video hidden></video>
               </div>
               <div class="project-detail-copy">
@@ -526,6 +531,6 @@
       </section>
     </main>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=home-loop-1"></script>
   </body>
 </html>

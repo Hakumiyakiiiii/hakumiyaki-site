@@ -951,7 +951,23 @@ const openCharacterShowcase = (title, items) => {
   galleryView.classList.add("show-character-showcase");
 };
 
+const updateCommercePreview = (card, visible) => {
+  card.querySelectorAll("[data-src]").forEach((media) => {
+    if (visible && !media.hasAttribute("src")) media.src = media.dataset.src;
+    if (media.tagName !== "VIDEO") return;
+    if (visible) media.play().catch(() => {});
+    else media.pause();
+  });
+};
+
+const previewObserver = "IntersectionObserver" in window
+  ? new IntersectionObserver((entries) => {
+      entries.forEach(({ target, isIntersecting }) => updateCommercePreview(target, isIntersecting));
+    }, { root: document.querySelector(".selected-work-content"), rootMargin: "80px 0px" })
+  : null;
+
 const renderProjectAssets = (key) => {
+  previewObserver?.disconnect();
   const assets = projectAssets[key] || [];
   const isCommerce = key === "commerce";
   const usesCommerceLayout = key === "commerce" || key === "characters";
@@ -987,6 +1003,10 @@ const renderProjectAssets = (key) => {
       (key === "commerce" && initial?.detailRow) ||
       (key === "characters" && !asset) ||
       (!usesCommerceLayout && !asset);
+    if (isCommerce && !card.hidden) {
+      if (previewObserver) previewObserver.observe(card);
+      else updateCommercePreview(card, true);
+    }
     if (!asset) return;
     const label = card.querySelector("em");
     const preview = card.querySelector("span");
@@ -1064,6 +1084,8 @@ const setGallery = (key) => {
 
 const showFolders = () => {
   if (!folderView || !galleryView) return;
+  previewObserver?.disconnect();
+  galleryView.querySelectorAll("video").forEach((video) => video.pause());
   galleryView.classList.remove("show-commerce-showcase");
   galleryView.classList.remove("show-commerce-image-showcase");
   galleryView.classList.remove("show-character-showcase");
@@ -1139,6 +1161,7 @@ imageCards.forEach((card) => {
 
 if (commerceShowcaseBack && galleryView) {
   commerceShowcaseBack.addEventListener("click", () => {
+    commerceShowcaseVideos.forEach((video) => video.pause());
     galleryView.classList.remove("show-commerce-showcase");
   });
 }

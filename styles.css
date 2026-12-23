@@ -116,6 +116,7 @@ button {
 
 .desktop-video {
   object-fit: cover;
+  pointer-events: none;
   z-index: 1;
 }
 
@@ -628,15 +629,15 @@ button {
 }
 
 .folder-commerce {
-  background-image: url("assets/folder-commerce-custom.png");
+  background-image: url("assets/folder-commerce-custom.webp");
 }
 
 .folder-character {
-  background-image: url("assets/folder-character-custom.png");
+  background-image: url("assets/folder-character-custom.webp");
 }
 
 .folder-spatial {
-  background-image: url("assets/folder-spatial-custom.png");
+  background-image: url("assets/folder-spatial-custom.webp");
 }
 
 .capability-folder:hover .folder-large,
